@@ -1,0 +1,43 @@
+Audit date: 2026-12-10 (Asia/Saigon)
+Python: 3.12.14
+Exit code: 0
+test_budget_counts_retries_before_network (test_batch.BatchTests.test_budget_counts_retries_before_network) ... ok
+test_checkpoint_resume_cached_rows_no_repeat (test_batch.BatchTests.test_checkpoint_resume_cached_rows_no_repeat) ... ok
+test_quota_stop_keeps_request_for_resume (test_batch.BatchTests.test_quota_stop_keeps_request_for_resume) ... ok
+test_search_cached_and_missing_year_priority (test_batch.BatchTests.test_search_cached_and_missing_year_priority) ... ok
+test_search_pagination_and_resume_token (test_batch.BatchTests.test_search_pagination_and_resume_token) ... ok
+test_api_quota_and_request_limit (test_collector.Tests.test_api_quota_and_request_limit) ... ok
+test_dates_dedup_stats (test_collector.Tests.test_dates_dedup_stats) ... ok
+test_export_safe_and_empty (test_collector.Tests.test_export_safe_and_empty) ... ok
+test_limit (test_collector.Tests.test_limit) ... ok
+test_match_boundaries_and_unicode (test_collector.Tests.test_match_boundaries_and_unicode) ... ok
+test_network_retries (test_collector.Tests.test_network_retries) ... ok
+test_pagination_replies_old_parent (test_collector.Tests.test_pagination_replies_old_parent) ... ok
+test_partial_api_error_keeps_rows (test_collector.Tests.test_partial_api_error_keeps_rows) ... ok
+test_video_inputs (test_collector.Tests.test_video_inputs) ... ok
+test_review_metadata_preserved_csv_excel (test_consolidation.ConsolidationTests.test_review_metadata_preserved_csv_excel) ... ok
+test_layout_and_raw_preservation (test_enrichment.EnrichmentTests.test_layout_and_raw_preservation) ... ok
+test_multiple_repeated_ambiguous_unknown (test_enrichment.EnrichmentTests.test_multiple_repeated_ambiguous_unknown) ... ok
+test_merges_preserve_counts_ids_and_source_years (test_management_excel.ManagementExcelTests.test_merges_preserve_counts_ids_and_source_years) ... ok
+test_plain_export_layout_and_xml (test_management_excel.ManagementExcelTests.test_plain_export_layout_and_xml) ... ok
+test_real_saved_data_and_no_network (test_management_excel.ManagementExcelTests.test_real_saved_data_and_no_network) ... ok
+test_case_boundaries_and_units (test_quality.QualityTests.test_case_boundaries_and_units) ... ok
+test_confidence_and_no_human_claim (test_quality.QualityTests.test_confidence_and_no_human_claim) ... ok
+test_exclusions_and_mixed_comment (test_quality.QualityTests.test_exclusions_and_mixed_comment) ... ok
+test_normalization_does_not_replace_excluded (test_quality.QualityTests.test_normalization_does_not_replace_excluded) ... ok
+test_submission_layout_counts_and_review (test_quality.QualityTests.test_submission_layout_counts_and_review) ... ok
+test_broken_xml_rejected (test_repair.RepairAuditTests.test_broken_xml_rejected) ... ok
+test_valid_plain_workbook (test_repair.RepairAuditTests.test_valid_plain_workbook) ... ok
+test_bulk_cache_no_repeat_metadata (test_ultra.UltraTests.test_bulk_cache_no_repeat_metadata) ... ok
+test_csv_bom_dedup_and_bad_row (test_ultra.UltraTests.test_csv_bom_dedup_and_bad_row) ... ok
+test_dry_run_no_key_network_or_write (test_ultra.UltraTests.test_dry_run_no_key_network_or_write) ... ok
+test_export_only_offline (test_ultra.UltraTests.test_export_only_offline) ... ok
+test_hard_guard_ten_requests_and_search_block (test_ultra.UltraTests.test_hard_guard_ten_requests_and_search_block) ... ok
+test_no_replies_page_size_resume_cache (test_ultra.UltraTests.test_no_replies_page_size_resume_cache) ... ok
+test_over_limit_rejected_before_client (test_ultra.UltraTests.test_over_limit_rejected_before_client) ... ok
+test_retry_cannot_exceed_quota (test_ultra.UltraTests.test_retry_cannot_exceed_quota) ... ok
+
+----------------------------------------------------------------------
+Ran 35 tests in 2.477s
+
+OK

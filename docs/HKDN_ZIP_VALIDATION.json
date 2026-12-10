@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "zip": "HKDN-NV18-BaoCao.zip",
+  "entries": 14,
+  "bytes": 29636,
+  "sha256": "60dfbb5cfc448f1382bd961a4702fb721a75921722e7719c5b92012feb0e1e54",
+  "crc_verified": true,
+  "entry_sha256_verified": true,
+  "secret_pattern_scan": "PASS",
+  "images_included": 0,
+  "git_push": "NOT_PERFORMED_ORIGINAL_REMOTE_UNVERIFIED"
+}

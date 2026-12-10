@@ -1,0 +1,14 @@
+.venv/
+.env
+__pycache__/
+outputs/
+*.pyc
+.tmp/
+submission/
+HKDN-*-BaoCao.zip
+.env.*
+!.env.example
+
+tests/tmp*/
+
+.playwright-mcp/

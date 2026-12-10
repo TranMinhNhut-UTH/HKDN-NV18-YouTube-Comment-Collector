@@ -1,0 +1,681 @@
+{
+  "total_comments": 525,
+  "comments_in_date_range": 525,
+  "valid_comments": 96,
+  "invalid_dates": 0,
+  "duplicates_removed": 0,
+  "by_year": {
+    "2021": 4,
+    "2022": 2,
+    "2023": 40,
+    "2024": 23,
+    "2025": 1,
+    "2026": 26
+  },
+  "abbreviation_frequency": {
+    "ko": 19,
+    "a": 13,
+    "vs": 11,
+    "hqua": 9,
+    "r": 9,
+    "e": 7,
+    "k": 6,
+    "j": 6,
+    "cj": 5,
+    "v": 4,
+    "trc": 3,
+    "đc": 3,
+    "hok": 3,
+    "lun": 3,
+    "t": 3,
+    "ny": 3,
+    "ae": 3,
+    "ok": 2,
+    "hông": 2,
+    "cx": 1,
+    "z": 1,
+    "mik": 1,
+    "dc": 1,
+    "mn": 1,
+    "ad": 1,
+    "vl": 1,
+    "lm": 1,
+    "dt": 1,
+    "nv": 1,
+    "h": 1,
+    "iu": 1,
+    "ah": 1
+  },
+  "abbreviation_comment_count": {
+    "ko": 19,
+    "a": 11,
+    "vs": 10,
+    "hqua": 9,
+    "r": 9,
+    "k": 6,
+    "j": 6,
+    "e": 6,
+    "cj": 5,
+    "v": 4,
+    "trc": 3,
+    "đc": 3,
+    "hok": 3,
+    "lun": 3,
+    "t": 3,
+    "ny": 3,
+    "ae": 3,
+    "ok": 2,
+    "hông": 2,
+    "cx": 1,
+    "z": 1,
+    "mik": 1,
+    "dc": 1,
+    "mn": 1,
+    "ad": 1,
+    "vl": 1,
+    "lm": 1,
+    "dt": 1,
+    "h": 1,
+    "nv": 1,
+    "iu": 1,
+    "ah": 1
+  },
+  "raw_by_year": {
+    "2021": 25,
+    "2022": 9,
+    "2023": 203,
+    "2024": 151,
+    "2025": 8,
+    "2026": 129
+  },
+  "in_range_by_year": {
+    "2021": 25,
+    "2022": 9,
+    "2023": 203,
+    "2024": 151,
+    "2025": 8,
+    "2026": 129
+  },
+  "valid_ratio": 0.18285714285714286,
+  "audit_date": "2026-12-10",
+  "source": "outputs/submission_quality_20261011T140043_726546Z",
+  "earliest_utc": "2021-12-14T11:45:56+00:00",
+  "latest_utc": "2026-10-11T10:07:04+00:00",
+  "raw_field_count": 27,
+  "raw_fields": [
+    "api_comment_json",
+    "api_video_json",
+    "author",
+    "author_channel_id",
+    "author_channel_url",
+    "author_profile_image_url",
+    "can_rate",
+    "can_reply",
+    "channel_id",
+    "channel_title",
+    "comment_etag",
+    "comment_id",
+    "comment_kind",
+    "comment_url",
+    "is_public",
+    "is_reply",
+    "like_count",
+    "parent_id",
+    "published_at",
+    "text",
+    "text_display",
+    "total_reply_count",
+    "updated_at",
+    "video_id",
+    "video_published_at",
+    "video_title",
+    "viewer_rating"
+  ],
+  "nonmatching_comments": 429,
+  "out_of_historical_range": 0,
+  "current_reference": {
+    "total_comments": 525,
+    "comments_in_date_range": 525,
+    "valid_comments": 96,
+    "invalid_dates": 0,
+    "duplicates_removed": 0,
+    "by_year": {
+      "2021": 4,
+      "2022": 2,
+      "2023": 40,
+      "2024": 23,
+      "2025": 1,
+      "2026": 26
+    },
+    "abbreviation_frequency": {
+      "ko": 19,
+      "a": 13,
+      "vs": 11,
+      "hqua": 9,
+      "r": 9,
+      "e": 7,
+      "k": 6,
+      "j": 6,
+      "cj": 5,
+      "v": 4,
+      "trc": 3,
+      "đc": 3,
+      "hok": 3,
+      "lun": 3,
+      "t": 3,
+      "ny": 3,
+      "ae": 3,
+      "ok": 2,
+      "hông": 2,
+      "cx": 1,
+      "z": 1,
+      "mik": 1,
+      "dc": 1,
+      "mn": 1,
+      "ad": 1,
+      "vl": 1,
+      "lm": 1,
+      "dt": 1,
+      "nv": 1,
+      "h": 1,
+      "iu": 1,
+      "ah": 1
+    },
+    "abbreviation_comment_count": {
+      "ko": 19,
+      "a": 11,
+      "vs": 10,
+      "hqua": 9,
+      "r": 9,
+      "k": 6,
+      "j": 6,
+      "e": 6,
+      "cj": 5,
+      "v": 4,
+      "trc": 3,
+      "đc": 3,
+      "hok": 3,
+      "lun": 3,
+      "t": 3,
+      "ny": 3,
+      "ae": 3,
+      "ok": 2,
+      "hông": 2,
+      "cx": 1,
+      "z": 1,
+      "mik": 1,
+      "dc": 1,
+      "mn": 1,
+      "ad": 1,
+      "vl": 1,
+      "lm": 1,
+      "dt": 1,
+      "h": 1,
+      "nv": 1,
+      "iu": 1,
+      "ah": 1
+    },
+    "raw_by_year": {
+      "2021": 25,
+      "2022": 9,
+      "2023": 203,
+      "2024": 151,
+      "2025": 8,
+      "2026": 129
+    },
+    "in_range_by_year": {
+      "2021": 25,
+      "2022": 9,
+      "2023": 203,
+      "2024": 151,
+      "2025": 8,
+      "2026": 129
+    },
+    "valid_ratio": 0.18285714285714286
+  },
+  "source_videos_with_data": 5,
+  "attempted_sources": 6,
+  "empty_text": 0,
+  "replacement_characters": 0,
+  "missing_fields": {
+    "api_comment_json": 0,
+    "api_video_json": 0,
+    "author": 0,
+    "author_channel_id": 0,
+    "author_channel_url": 0,
+    "author_profile_image_url": 0,
+    "can_rate": 0,
+    "can_reply": 25,
+    "channel_id": 0,
+    "channel_title": 0,
+    "comment_etag": 0,
+    "comment_id": 0,
+    "comment_kind": 0,
+    "comment_url": 0,
+    "is_public": 25,
+    "is_reply": 0,
+    "like_count": 0,
+    "parent_id": 500,
+    "published_at": 0,
+    "text": 0,
+    "text_display": 0,
+    "total_reply_count": 25,
+    "updated_at": 0,
+    "video_id": 0,
+    "video_published_at": 0,
+    "video_title": 0,
+    "viewer_rating": 0
+  },
+  "csv_counts": {
+    "abbreviations": 32,
+    "abbreviation_details": 123,
+    "by_year": 6,
+    "filtered": 96,
+    "quality_review": 136,
+    "raw": 525,
+    "source_summary": 6
+  },
+  "workbook_counts": {
+    "raw": 525,
+    "filtered": 96,
+    "by_year": 6,
+    "abbreviations": 32,
+    "abbreviation_details": 123,
+    "quality_review": 136,
+    "source_summary": 6
+  },
+  "abbreviation_dictionary": [
+    "a",
+    "acc",
+    "ad",
+    "ae",
+    "ah",
+    "ak",
+    "avt",
+    "bff",
+    "bh",
+    "bt",
+    "bth",
+    "bthg",
+    "bâyh",
+    "cj",
+    "clm",
+    "cmn",
+    "cmt",
+    "cr",
+    "cty",
+    "cv",
+    "cx",
+    "dc",
+    "dg",
+    "dh",
+    "dk",
+    "dt",
+    "e",
+    "fb",
+    "gv",
+    "h",
+    "hem",
+    "hn",
+    "hok",
+    "hong",
+    "hqa",
+    "hqua",
+    "hs",
+    "hông",
+    "ib",
+    "iu",
+    "j",
+    "k",
+    "kb",
+    "kh",
+    "khum",
+    "klq",
+    "ko",
+    "kq",
+    "lm",
+    "lmj",
+    "lun",
+    "m",
+    "mik",
+    "mn",
+    "nch",
+    "ngta",
+    "nhma",
+    "nma",
+    "ns",
+    "nt",
+    "nv",
+    "nx",
+    "ny",
+    "ok",
+    "oke",
+    "oki",
+    "p",
+    "ph",
+    "pls",
+    "plz",
+    "ql",
+    "qt",
+    "qtr",
+    "qtrong",
+    "r",
+    "rep",
+    "sdt",
+    "sr",
+    "sry",
+    "stt",
+    "sv",
+    "sđt",
+    "t",
+    "thcs",
+    "thoy",
+    "thpt",
+    "thui",
+    "tks",
+    "trc",
+    "trog",
+    "troq",
+    "uh",
+    "uk",
+    "v",
+    "vch",
+    "vcl",
+    "vl",
+    "vs",
+    "xg",
+    "xog",
+    "z",
+    "đc",
+    "đg",
+    "đh",
+    "đk",
+    "đt"
+  ],
+  "top10": [
+    [
+      "ko",
+      19
+    ],
+    [
+      "a",
+      13
+    ],
+    [
+      "vs",
+      11
+    ],
+    [
+      "hqua",
+      9
+    ],
+    [
+      "r",
+      9
+    ],
+    [
+      "e",
+      7
+    ],
+    [
+      "k",
+      6
+    ],
+    [
+      "j",
+      6
+    ],
+    [
+      "cj",
+      5
+    ],
+    [
+      "v",
+      4
+    ]
+  ],
+  "files": [
+    {
+      "name": "abbreviations.csv",
+      "bytes": 301
+    },
+    {
+      "name": "abbreviations.json",
+      "bytes": 1640
+    },
+    {
+      "name": "abbreviation_details.csv",
+      "bytes": 27103
+    },
+    {
+      "name": "abbreviation_details.json",
+      "bytes": 51096
+    },
+    {
+      "name": "abbreviation_meanings.json",
+      "bytes": 4337
+    },
+    {
+      "name": "by_year.csv",
+      "bytes": 149
+    },
+    {
+      "name": "by_year.json",
+      "bytes": 492
+    },
+    {
+      "name": "comments.xlsx",
+      "bytes": 381292
+    },
+    {
+      "name": "excluded_matches.json",
+      "bytes": 3079
+    },
+    {
+      "name": "filtered.csv",
+      "bytes": 533602
+    },
+    {
+      "name": "filtered.json",
+      "bytes": 615858
+    },
+    {
+      "name": "layout_preview.png",
+      "bytes": 62963
+    },
+    {
+      "name": "manifest.json",
+      "bytes": 132993
+    },
+    {
+      "name": "quality_review.csv",
+      "bytes": 49887
+    },
+    {
+      "name": "quality_review.json",
+      "bytes": 106439
+    },
+    {
+      "name": "raw.csv",
+      "bytes": 2864383
+    },
+    {
+      "name": "raw.json",
+      "bytes": 3213329
+    },
+    {
+      "name": "source_summary.csv",
+      "bytes": 2239
+    },
+    {
+      "name": "source_summary.json",
+      "bytes": 3010
+    },
+    {
+      "name": "statistics.json",
+      "bytes": 1939
+    },
+    {
+      "name": "TEST_RESULTS.md",
+      "bytes": 1047
+    },
+    {
+      "name": "validation.json",
+      "bytes": 381
+    }
+  ],
+  "dataset_inventory": [
+    {
+      "path": "outputs/batch_trial/export_20261011T113918_890435Z/raw.json",
+      "source": "YOUTUBE_DATA_API_V3",
+      "mode": "batch",
+      "rows": 101,
+      "unique_ids": 101,
+      "start": "2021-10-11",
+      "end": "2026-10-11",
+      "bytes": 646394
+    },
+    {
+      "path": "outputs/batch_trial/export_20261011T114047_923925Z/raw.json",
+      "source": "YOUTUBE_DATA_API_V3",
+      "mode": "batch",
+      "rows": 101,
+      "unique_ids": 101,
+      "start": "2021-10-11",
+      "end": "2026-10-11",
+      "bytes": 646394
+    },
+    {
+      "path": "outputs/final_dataset_20261011T133727_824115Z/raw.json",
+      "source": "YOUTUBE_DATA_API_V3",
+      "mode": "offline-consolidated",
+      "rows": 525,
+      "unique_ids": 525,
+      "start": "2021-10-11",
+      "end": "2026-10-11",
+      "bytes": 3213329
+    },
+    {
+      "path": "outputs/final_dataset_20261011T133818_035693Z/raw.json",
+      "source": "YOUTUBE_DATA_API_V3",
+      "mode": "offline-consolidated",
+      "rows": 525,
+      "unique_ids": 525,
+      "start": "2021-10-11",
+      "end": "2026-10-11",
+      "bytes": 3213329
+    },
+    {
+      "path": "outputs/historical_trial/export_20261011T123728_694994Z/raw.json",
+      "source": "YOUTUBE_DATA_API_V3",
+      "mode": "ultra-low",
+      "rows": 200,
+      "unique_ids": 200,
+      "start": "2021-10-11",
+      "end": "2026-10-11",
+      "bytes": 1230933
+    },
+    {
+      "path": "outputs/historical_trial/export_20261011T125108_190946Z/raw.json",
+      "source": "YOUTUBE_DATA_API_V3",
+      "mode": "ultra-low",
+      "rows": 400,
+      "unique_ids": 400,
+      "start": "2021-10-11",
+      "end": "2026-10-11",
+      "bytes": 2413265
+    },
+    {
+      "path": "outputs/live_20261011T104756_512855Z/raw.json",
+      "source": "YOUTUBE_DATA_API_V3",
+      "mode": null,
+      "rows": 0,
+      "unique_ids": 0,
+      "start": "2021-10-11",
+      "end": "2026-10-11",
+      "bytes": 2
+    },
+    {
+      "path": "outputs/live_20261011T104810_538925Z/raw.json",
+      "source": "YOUTUBE_DATA_API_V3",
+      "mode": null,
+      "rows": 100,
+      "unique_ids": 100,
+      "start": "2021-10-11",
+      "end": "2026-10-11",
+      "bytes": 642042
+    },
+    {
+      "path": "outputs/live_readable_v2/raw.json",
+      "source": "YOUTUBE_DATA_API_V3",
+      "mode": null,
+      "rows": 100,
+      "unique_ids": 100,
+      "start": "2021-10-11",
+      "end": "2026-10-11",
+      "bytes": 642042
+    },
+    {
+      "path": "outputs/sample_20261011T090144_587945Z/raw.json",
+      "source": "SAMPLE_NOT_REAL",
+      "mode": null,
+      "rows": 5,
+      "unique_ids": 5,
+      "start": "2021-10-11",
+      "end": "2026-10-11",
+      "bytes": 781
+    },
+    {
+      "path": "outputs/sample_20261011T090220_239054Z/raw.json",
+      "source": "SAMPLE_NOT_REAL",
+      "mode": null,
+      "rows": 5,
+      "unique_ids": 5,
+      "start": "2021-10-11",
+      "end": "2026-10-11",
+      "bytes": 781
+    },
+    {
+      "path": "outputs/sample_verified/raw.json",
+      "source": "SAMPLE_NOT_REAL",
+      "mode": null,
+      "rows": 5,
+      "unique_ids": 5,
+      "start": "2021-10-11",
+      "end": "2026-10-11",
+      "bytes": 781
+    },
+    {
+      "path": "outputs/submission_quality_20261011T135940_256159Z/raw.json",
+      "source": "YOUTUBE_DATA_API_V3",
+      "mode": "offline-consolidated",
+      "rows": 525,
+      "unique_ids": 525,
+      "start": null,
+      "end": null,
+      "bytes": 3213329
+    },
+    {
+      "path": "outputs/submission_quality_20261011T140043_726546Z/raw.json",
+      "source": "YOUTUBE_DATA_API_V3",
+      "mode": "offline-consolidated",
+      "rows": 525,
+      "unique_ids": 525,
+      "start": null,
+      "end": null,
+      "bytes": 3213329
+    },
+    {
+      "path": "outputs/ultra/export_20261011T121110_463528Z/raw.json",
+      "source": "YOUTUBE_DATA_API_V3",
+      "mode": "ultra-low",
+      "rows": 100,
+      "unique_ids": 100,
+      "start": "2021-10-11",
+      "end": "2026-10-11",
+      "bytes": 638282
+    }
+  ],
+  "api_requests_this_audit": 0,
+  "prior_data_files_unchanged": 253
+}

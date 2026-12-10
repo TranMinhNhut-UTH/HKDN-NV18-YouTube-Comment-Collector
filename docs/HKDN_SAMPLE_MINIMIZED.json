@@ -1,0 +1,82 @@
+{
+  "note": "Chiếu các trường từ dữ liệu thật, tối đa 2 comment khớp mỗi năm. Đã bỏ toàn bộ văn bản, ID, tác giả, URL, payload; không dùng để đánh giá ngữ nghĩa.",
+  "rows": [
+    {
+      "published_year": "2021",
+      "like_count": 0,
+      "is_reply": false,
+      "matched_abbreviations": "k, trc, z",
+      "abbreviation_occurrences": 3
+    },
+    {
+      "published_year": "2021",
+      "like_count": 3,
+      "is_reply": false,
+      "matched_abbreviations": "r",
+      "abbreviation_occurrences": 1
+    },
+    {
+      "published_year": "2022",
+      "like_count": 0,
+      "is_reply": false,
+      "matched_abbreviations": "hok",
+      "abbreviation_occurrences": 1
+    },
+    {
+      "published_year": "2022",
+      "like_count": 0,
+      "is_reply": false,
+      "matched_abbreviations": "ko",
+      "abbreviation_occurrences": 1
+    },
+    {
+      "published_year": "2023",
+      "like_count": 0,
+      "is_reply": false,
+      "matched_abbreviations": "ko",
+      "abbreviation_occurrences": 1
+    },
+    {
+      "published_year": "2023",
+      "like_count": 0,
+      "is_reply": false,
+      "matched_abbreviations": "mik",
+      "abbreviation_occurrences": 1
+    },
+    {
+      "published_year": "2024",
+      "like_count": 0,
+      "is_reply": false,
+      "matched_abbreviations": "cj",
+      "abbreviation_occurrences": 1
+    },
+    {
+      "published_year": "2024",
+      "like_count": 0,
+      "is_reply": false,
+      "matched_abbreviations": "ko",
+      "abbreviation_occurrences": 1
+    },
+    {
+      "published_year": "2025",
+      "like_count": 1,
+      "is_reply": false,
+      "matched_abbreviations": "a",
+      "abbreviation_occurrences": 1
+    },
+    {
+      "published_year": "2026",
+      "like_count": 5,
+      "is_reply": false,
+      "matched_abbreviations": "k",
+      "abbreviation_occurrences": 1
+    },
+    {
+      "published_year": "2026",
+      "like_count": 7,
+      "is_reply": false,
+      "matched_abbreviations": "hqua, vs",
+      "abbreviation_occurrences": 2
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+[
+  {"comment_id":"SAMPLE_1","video_id":"SAMPLE_ONLY","text":"MN ko biết, KO hỏi ngta!","published_at":"2021-10-10T17:00:00Z","updated_at":"2021-10-10T17:00:00Z","author":"SAMPLE author"},
+  {"comment_id":"SAMPLE_2","video_id":"SAMPLE_ONLY","parent_id":"SAMPLE_1","is_reply":true,"text":"Mik cx đc","published_at":"2026-10-11T16:59:59Z"},
+  {"comment_id":"SAMPLE_3","video_id":"SAMPLE_ONLY","text":"Không chứa viết tắt","published_at":"2024-01-01T00:00:00Z"},
+  {"comment_id":"SAMPLE_4","video_id":"SAMPLE_ONLY","text":"ko","published_at":"2026-10-11T17:00:00Z"},
+  {"comment_id":"SAMPLE_1","video_id":"SAMPLE_ONLY","text":"MN ko biết, KO hỏi ngta!","published_at":"2021-10-10T17:00:00Z"},
+  {"comment_id":"SAMPLE_5","video_id":"SAMPLE_ONLY","text":"ko","published_at":null}
+]

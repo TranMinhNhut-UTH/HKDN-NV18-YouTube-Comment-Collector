@@ -103,10 +103,10 @@ CSV có UTF-8 BOM. Excel: Data → From Text/CSV → chọn UTF-8; JSON mở b�
 - Không commit .env, venv, raw, checkpoint hoặc thông tin tác giả. Gói báo cáo dùng số liệu tổng hợp và mẫu chiếu metadata không có văn bản, ID, tác giả, URL. Dữ liệu gốc luôn giữ nguyên trong máy.
 
 
-## G?i b?n giao cu?i
+## Gói bàn giao cuối
 
-`HKDN-NV18-BaoCao.zip` ch?a t?i li?u, th?ng k?, schema, log 35 PASS v? m?u metadata t?i gi?n. H??ng d?n t?i ?a 4 ?nh n?m trong HKDN_EVIDENCE. Repository GitHub m?i ?? t?o v? push branch main; xem HKDN_GIT_STATUS. G?i t?n c? gi? c?c b? ?? b?o to?n l?ch s?, d?ng g?i NV18 cho b?o c?o.
+`HKDN-NV18-BaoCao.zip` chứa tài liệu, thống kê, schema, log 35 PASS và mẫu metadata tối giản. Hướng dẫn tối đa 4 ảnh nằm trong HKDN_EVIDENCE. Repository mới đã tạo và push branch main; xem HKDN_GIT_STATUS. Gói ZIP là snapshot trước xuất bản GitHub, không tự cập nhật theo các commit mới.
 
-D? li?u outputs/submission c? ch? gi? c?c b?, kh?ng c? tr?n GitHub. Sau clone, l?nh fixture ch?y ??c l?p; reexport, workbook qu?n l?, script audit v? c?c test ??i chi?u dataset th?t c?n b?n d? li?u c?c b? t??ng ?ng. Log 35 PASS ph?n ?nh workspace c? dataset, kh?ng cam k?t to?n b? 35 test ch?y tr?n clone kh?ng c? d? li?u.
+Dữ liệu outputs/submission cũ chỉ giữ cục bộ, không có trên GitHub. Sau clone, fixture chạy độc lập; reexport, workbook quản lý, script audit và các test đối chiếu dữ liệu thật cần dataset cục bộ tương ứng. Log 35 PASS phản ánh workspace có dataset, không cam kết đủ 35 test chạy trên clone không có dữ liệu.
 
-Ki?m tra b?o m?t v? ?i?u ki?n chuy?n Public: [HKDN_SECURITY_REVIEW](docs/HKDN_SECURITY_REVIEW.md). Repository ti?p t?c Private trong khi ch? x?c nh?n x? l? kh?a c?; kh?ng g?i kh?a qua chat/Git.
+Kiểm tra bảo mật và điều kiện chuyển Public: [HKDN_SECURITY_REVIEW](docs/HKDN_SECURITY_REVIEW.md). Repository giữ Private trong khi chờ xác nhận xử lý khóa cũ; không gửi khóa qua chat/Git.

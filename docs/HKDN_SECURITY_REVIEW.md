@@ -1,30 +1,29 @@
-# Ki?m tra b?o m?t cu?i ? NV18
+﻿# Kiểm tra bảo mật cuối — NV18
 
-Ng?y ki?m tra: 10/12/2026 (Asia/Saigon). Repository: https://github.com/TranMinhNhut-UTH/HKDN-NV18-YouTube-Comment-Collector
+Ngày kiểm tra: 10/12/2026 (Asia/Saigon).
+Repository: https://github.com/TranMinhNhut-UTH/HKDN-NV18-YouTube-Comment-Collector
 
-## Ph?m vi v? k?t qu?
+## Phạm vi và kết quả
 
-?? fetch remote v? tags; remote ch? c? branch main, kh?ng c? tag ho?c pull refs t?i th?i ?i?m ki?m tra. ?? qu?t 2 commit tr??c b?o c?o n?y, 53 blob l?ch s?, 50 file tracked v? source c?c b? trong collector/tests/tools/sources. B?o c?o kh?ng ch?a gi? tr? kh?a hay token. Kh?ng g?i YouTube API, kh?ng thu th?p th?m d? li?u v? kh?ng s?a ch?c n?ng.
+Đã fetch remote và tags: chỉ có branch main, không có tag hoặc pull ref. Đã quét 2 commit trước báo cáo, 53 blob lịch sử, 50 file tracked và source cục bộ trong collector/tests/tools/sources. Không gọi YouTube API, không thu thập dữ liệu và không sửa chức năng.
 
-C?c m?u qu?t g?m Google API key, GitHub token, OAuth secret, AWS access key, Slack token, JWT, private key, bearer token v? URL ch?a credential; ??ng th?i d? email, literal t?c gi?/k?nh v? permalink/ID comment. Kh?ng ph?t hi?n credential th?t ho?c nh?n d?ng t?c gi? b?nh lu?n trong c?c blob Git ?? ki?m tra. B?n ph?t hi?n ban ??u ??u ???c ??i chi?u: khu?n URL f-string trong collector/api.py; URL d?ng ID x/video abcdefghijk trong hai unit test; t?c gi? SAMPLE author trong fixture t? t?o. Kh?ng ph?i ng??i d?ng th?t.
+Đã dò Google API key, GitHub token, OAuth secret, AWS access key, Slack token, JWT, private key, bearer token, URL chứa credential, email, literal tác giả/kênh và permalink/ID comment. Không phát hiện credential thật hoặc nhận dạng tác giả bình luận trong các blob Git. Bốn phát hiện ban đầu là khuôn URL f-string trong api.py, URL dùng ID x/video abcdefghijk trong hai test và SAMPLE author trong fixture tự tạo.
 
-.env kh?ng tracked, ???c gitignore; .env.example ch? c? YOUTUBE_API_KEY= tr?ng v? tr?ng th?i ?? ?? c? t? commit ??u ti?n. Kh?ng c? outputs/, submission/, .venv/ ho?c .env trong c?y ???c theo d?i hay l?ch s? ?? ki?m tra. D? li?u raw/workbook c? c? th?ng tin t?c gi? ???c gi? c?c b?. Source c? m? x? l? c?c tr??ng author/ID/URL l? schema, kh?ng ph?i b?n ghi t?c gi? th?t. C?c URL/ID video ngu?n trong t?i li?u kh?ng ph?i ID t?c gi? b?nh lu?n.
+.env không tracked và được gitignore. .env.example chỉ chứa YOUTUBE_API_KEY= trống từ commit đầu tiên. Không có outputs/, submission/, .venv/ hoặc .env trong lịch sử đã kiểm tra. Dữ liệu thật có tác giả giữ cục bộ; schema xử lý author/ID/URL trong source không phải dữ liệu tác giả thật.
 
-## Kh?a th?t v? gi?i h?n k?t lu?n
+## Xác minh khóa
 
-Ch? ??nh d?ng AIza kh?ng ?? ch?ng minh kh?a th?t. ?? m? Google Cloud Console trong ??ng project **hkdn-nv18** (t?n hi?n th? HKDN-NV18), th?y kh?a **HKDN-NV18-YouTube-Collector**, t?o **11/10/2026**, gi?i h?n **YouTube Data API v3**. ?? so s?nh SHA-256 ngay trong b? nh? gi?a kh?a ???c hi?n th? tr?n Cloud Console v? kh?a trong .env c?c b?: kh?p ho?n to?n. Kh?ng ghi gi? tr? kh?a v?o b?o c?o/Git, kh?ng ki?m tra hi?u l?c b?ng g?i API. ??y l? b?ng ch?ng kh?a c?c b? l? credential th?t do Google Cloud qu?n l?, kh?ng kh?ng ??nh kh?a c?n g?i API th?nh c?ng.
+Định dạng AIza không tự chứng minh khóa thật. Đã mở Google Cloud Console đúng project **hkdn-nv18** (HKDN-NV18), thấy khóa **HKDN-NV18-YouTube-Collector**, tạo **11/10/2026**, giới hạn **YouTube Data API v3**. SHA-256 của khóa trên Console khớp hoàn toàn với khóa trong .env cục bộ. Không ghi giá trị khóa vào báo cáo/Git, không gọi API để thử hiệu lực. Đã xác minh khóa cục bộ là credential thật do Cloud quản lý, chưa kết luận còn hoạt động.
 
-Gi? tr? tr??c ??y trong .env.example ?? b? thay tr??c git init; kh?ng c? b?n c? trong l?ch s? repository m?i ?? ??i chi?u ??c l?p. V? v?y kh?ng ?? c?n c? k?t lu?n gi? tr? c? ch? l? m?u, c?ng kh?ng kh?ng ??nh ch?c ch?n n? tr?ng kh?a c?c b?. V?i kh? n?ng ?? l? trong file m?u/phi?n l?m vi?c tr??c, n?n x? l? kh?a li?n quan nh? c? nguy c? l?. Ch?a c? b?ng ch?ng ?? thu h?i ho?c xoay kh?a; repository ti?p t?c PRIVATE. Kh?ng t? x?a/thu h?i kh?a v? kh?ng ch?m project kh?c.
+Giá trị cũ trong .env.example đã được thay trước git init; không còn bản cũ trong lịch sử để đối chiếu độc lập. Chưa đủ căn cứ kết luận giá trị cũ chỉ là mẫu, cũng chưa chứng minh chắc chắn nó trùng khóa cục bộ. Với khả năng lộ trước đây, nên xử lý khóa liên quan như có nguy cơ lộ. Chưa có bằng chứng đã thu hồi hoặc xoay khóa; repository giữ PRIVATE. Không tự xóa/thu hồi khóa hoặc chạm project khác.
 
-## Ng??i d?ng x? l? ??ng kh?a tr?n Google Cloud
+## Người dùng xử lý đúng khóa
 
-1. M? https://console.cloud.google.com/apis/credentials?project=hkdn-nv18 v? ki?m tra b? ch?n project ??ng ID hkdn-nv18 tr??c m?i thao t?c.
-2. Trong API Keys, ch?n HKDN-NV18-YouTube-Collector. Ki?m tra t?n, ng?y t?o 11/10/2026, gi?i h?n YouTube Data API v3. ??i chi?u gi? tr? v?i .env ngay tr?n m?y n?u c?n; kh?ng ch?p/g?i/commit gi? tr? kh?a.
-3. N?u c?n c?n ch?y live: t?o kh?a thay th? trong ch?nh project n?y, gi?i h?n YouTube Data API v3, c?p nh?t .env c?c b?, r?i thu h?i/x?a kh?a c? ??ng m?c ?? ??i chi?u. N?u kh?ng c?n c?n live, c? th? thu h?i kh?a c? sau khi x?c nh?n kh?ng c? ?ng d?ng kh?c d?ng chung. Kh?ng x?a kh?a ? project kh?c ho?c ch? v? t?n g?n gi?ng. Kh?ng c?n ch?y thu th?p ?? th?c hi?n ??t b?o m?t n?y.
-4. X?c nh?n kh?a c? ?? b? thu h?i (ho?c cung c?p c?n c? x?c nh?n gi? tr? c? ch? l? m?u). Kh?ng g?i kh?a m?i. Khi c? x?c nh?n, ti?p t?c ki?m tra ?i?u ki?n v? chuy?n Public theo quy?n ng??i d?ng ?? c?p.
+1. Mở https://console.cloud.google.com/apis/credentials?project=hkdn-nv18 và kiểm tra ID project hkdn-nv18 trước thao tác.
+2. Chọn API key HKDN-NV18-YouTube-Collector, đối chiếu ngày tạo 11/10/2026 và giới hạn YouTube Data API v3. Nếu cần, so sánh giá trị với .env ngay trên máy; không gửi/chụp/commit khóa.
+3. Nếu còn cần chạy live, tạo khóa thay thế trong đúng project, giới hạn API, cập nhật .env cục bộ rồi thu hồi khóa cũ đã đối chiếu. Nếu không cần live, có thể thu hồi khóa cũ sau khi xác nhận không có ứng dụng khác dùng chung. Không xóa khóa project khác hoặc chỉ dựa vào tên gần giống. Không cần chạy thu thập dữ liệu cho bước này.
+4. Xác nhận khóa cũ đã thu hồi hoặc cung cấp căn cứ giá trị cũ là mẫu. Không gửi khóa mới. Sau xác nhận mới tiếp tục chuyển Public theo quyền đã cấp.
 
-## ?i?u ki?n xu?t b?n
+## Điều kiện xuất bản
 
-Ki?m tra Git hi?n kh?ng ph?t hi?n b? m?t, nh?ng v?n ?? kh?a c? ch?a ???c gi?i quy?t. Ch?a chuy?n Public v? ch?a th? ki?m tra truy c?p ?n danh c?ng khai. ?? ki?m tra trang repository c? nh?n Private v? README render ti?u ?? HKDN NV18 ? YouTube Comment Collector. Ch? sau x? l? kh?a m?i ki?m tra truy c?p c?ng khai v? README ??y ??.
-
-Qu?t m?u v? r? so?t th? c?ng gi?m r?i ro, kh?ng ph?i ch?ng minh tuy?t ??i m?i lo?i b? m?t/PII ??u kh?ng t?n t?i. K?t lu?n ?p d?ng c?c file/ref quan s?t ???c, kh?ng bao g?m d? li?u ri?ng t? c?c b? b? lo?i kh?i Git hay b?n sao ngo?i workspace. C?c snapshot tr?nh duy?t ? .playwright-mcp/ ???c ignore v? kh?ng xu?t b?n.
+Git hiện không phát hiện bí mật, nhưng vấn đề khóa cũ chưa giải quyết. Chưa chuyển Public, chưa thể xác minh truy cập công khai ẩn danh. Đã xác minh nhãn Private và README render đúng tiêu đề trên trang GitHub đăng nhập. Quét mẫu và rà soát thủ công không bảo đảm tuyệt đối mọi loại bí mật/PII; kết luận chỉ áp dụng file/ref quan sát được. Snapshot trình duyệt .playwright-mcp/ được ignore, không xuất bản.

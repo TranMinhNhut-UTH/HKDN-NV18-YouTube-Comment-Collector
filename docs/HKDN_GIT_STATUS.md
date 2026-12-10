@@ -1,20 +1,12 @@
-# Tr?ng th?i GitHub NV18
+﻿# Trạng thái GitHub NV18
 
-Theo quy?n ng??i d?ng c?p sau khi kh?ng t?m ???c repository g?c, ?? x?c minh t?i kho?n **TranMinhNhut-UTH**, ki?m tra trang t?o repo b?o t?n **HKDN-NV18-YouTube-Comment-Collector is available**, r?i t?o repository m?i **Private**.
+Đã xác minh tài khoản TranMinhNhut-UTH và tên repository còn trống trước khi tạo mới theo quyền người dùng. Repository **Private**:
+https://github.com/TranMinhNhut-UTH/HKDN-NV18-YouTube-Comment-Collector
 
-Repository: https://github.com/TranMinhNhut-UTH/HKDN-NV18-YouTube-Comment-Collector
+Branch main, remote origin cùng URL với đuôi .git. Commit đầu tiên 62a9c5c đã push; lịch sử Git ghi các commit tài liệu tiếp theo và HEAD hiện tại.
 
-Branch: main. Remote origin: https://github.com/TranMinhNhut-UTH/HKDN-NV18-YouTube-Comment-Collector.git
+Đã rà soát 50 file source/test/fixture/cấu hình/tài liệu. .env.example được làm trống trước commit đầu tiên. Không đưa .env, venv, outputs, submission, dataset có tác giả, ZIP hoặc snapshot trình duyệt lên GitHub. sources/, videos.csv và hai script verify cũ giữ cục bộ ngoài commit.
 
-Commit ??u ti?n: 62a9c5c ? chore: publish NV18 collector source and finalized documentation. ?? push th?nh c?ng v? thi?t l?p theo d?i origin/main. Commit t?i li?u ti?p theo c?p nh?t link clone v? tr?ng th?i n?y; xem l?ch s? Git ?? l?y HEAD cu?i c?ng.
+Xem [kiểm tra bảo mật cuối](HKDN_SECURITY_REVIEW.md): khóa cục bộ khớp credential thật của project hkdn-nv18; chưa có bằng chứng thu hồi. Giữ Private đến khi xử lý khóa cũ. Không phát hiện credential thật hoặc PII tác giả trong lịch sử Git đã quét.
 
-?? r? so?t 50 file source, unit test, fixture t? t?o, c?u h?nh c?ng khai v? t?i li?u. .env.example tr??c ?? ch?a gi? tr? c? d?ng API key, ?? l?m tr?ng tr??c commit ??u ti?n; c?n thu h?i/t?o l?i kh?a c? trong Google Cloud. Kh?ng c? kh?a ?? trong l?ch s? repository m?i. Kh?ng ??a .env, venv, outputs, submission, dataset g?c/workbook c? t?c gi?, ZIP b?o c?o ho?c ?nh browser l?n GitHub. M?u metadata t?i gi?n ?? b? v?n b?n, ID, t?c gi?, URL v? API payload.
-
-.gitignore ?? ki?m tra; c?c file ngu?n th? c?ng sources/, videos.csv v? hai script verify c? gi? c?c b? ngo?i commit. ??y kh?ng ph?i d? li?u b? m?t. Repository private ch? cho t?i kho?n ???c c?p quy?n truy c?p; th?m gi?ng vi?n/c?ng t?c vi?n khi c?n.
-
-?i?u tra tr??c ??: kh?ng c? .git t?i workspace v? cha; ba repository d??i C:/Code thu?c project kh?c. Kh?ng ?? c?n c? k?t lu?n nguy?n nh?n metadata thi?u. Repository hi?n t?i l? repository m?i ???c ng??i d?ng cho ph?p, kh?ng tuy?n b? ?? kh?i ph?c l?ch s? c?. Hai website WordPress n?m ngo?i ph?m vi.
-
-
-## Ki?m tra b?o m?t cu?i
-
-Xem [HKDN_SECURITY_REVIEW.md](HKDN_SECURITY_REVIEW.md). ?? x?c minh kh?a c?c b? kh?p credential th?t trong ??ng project hkdn-nv18 b?ng SHA-256; ch?a c? b?ng ch?ng ?? thu h?i. Repository v?n Private cho ??n khi gi?i quy?t kh?a c?. Kh?ng ph?t hi?n kh?a ho?c PII t?c gi? trong l?ch s? Git ?? qu?t.
+Trước khi tạo mới, workspace không có .git; ba repository tìm dưới C:/Code thuộc project khác. Không xác định được nguyên nhân thiếu metadata và không tuyên bố khôi phục lịch sử cũ. Hai website WordPress đã nộp riêng, ngoài phạm vi.

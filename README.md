@@ -19,7 +19,12 @@ Các báo cáo cũ trong docs/ mô tả lịch sử 11/10/2026; dùng tài liệ
 
 ## Cài đặt từ thư mục gốc dự án
 
-Python 3.10+ (audit: 3.12.14). Workspace hiện tại thiếu `.git`, chưa xác minh được URL clone/remote. Khi có URL đúng của nhóm, dùng `git clone <URL-repository-cua-nhom>`, rồi cd vào thư mục vừa clone. Không dùng một URL phỏng đoán.
+Python 3.10+ (audit: 3.12.14). Repository Private: [https://github.com/TranMinhNhut-UTH/HKDN-NV18-YouTube-Comment-Collector](https://github.com/TranMinhNhut-UTH/HKDN-NV18-YouTube-Comment-Collector). C?n quy?n truy c?p b?ng t?i kho?n GitHub ???c c?p ph?p.
+
+```powershell
+git clone https://github.com/TranMinhNhut-UTH/HKDN-NV18-YouTube-Comment-Collector.git
+cd HKDN-NV18-YouTube-Comment-Collector
+```
 
 ```powershell
 python -m venv .venv
@@ -100,4 +105,6 @@ CSV có UTF-8 BOM. Excel: Data → From Text/CSV → chọn UTF-8; JSON mở b�
 
 ## G?i b?n giao cu?i
 
-`HKDN-NV18-BaoCao.zip` ch?a t?i li?u, th?ng k?, schema, log 35 PASS v? m?u metadata t?i gi?n. H??ng d?n t?i ?a 4 ?nh n?m trong HKDN_EVIDENCE. Ch?a c? URL GitHub NV18 ???c x?c minh; ch?a commit/push. G?i t?n c? gi? c?c b? ?? b?o to?n l?ch s?, d?ng g?i NV18 cho b?o c?o.
+`HKDN-NV18-BaoCao.zip` ch?a t?i li?u, th?ng k?, schema, log 35 PASS v? m?u metadata t?i gi?n. H??ng d?n t?i ?a 4 ?nh n?m trong HKDN_EVIDENCE. Repository GitHub m?i ?? t?o v? push branch main; xem HKDN_GIT_STATUS. G?i t?n c? gi? c?c b? ?? b?o to?n l?ch s?, d?ng g?i NV18 cho b?o c?o.
+
+D? li?u outputs/submission c? ch? gi? c?c b?, kh?ng c? tr?n GitHub. Sau clone, l?nh fixture ch?y ??c l?p; reexport, workbook qu?n l?, script audit v? c?c test ??i chi?u dataset th?t c?n b?n d? li?u c?c b? t??ng ?ng. Log 35 PASS ph?n ?nh workspace c? dataset, kh?ng cam k?t to?n b? 35 test ch?y tr?n clone kh?ng c? d? li?u.

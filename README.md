@@ -19,7 +19,7 @@ Các báo cáo cũ trong docs/ mô tả lịch sử 11/10/2026; dùng tài liệ
 
 ## Cài đặt từ thư mục gốc dự án
 
-Python 3.10+ (audit: 3.12.14). Repository Private: [https://github.com/TranMinhNhut-UTH/HKDN-NV18-YouTube-Comment-Collector](https://github.com/TranMinhNhut-UTH/HKDN-NV18-YouTube-Comment-Collector). C?n quy?n truy c?p b?ng t?i kho?n GitHub ???c c?p ph?p.
+Python 3.10+ (audit: 3.12.14).
 
 ```powershell
 git clone https://github.com/TranMinhNhut-UTH/HKDN-NV18-YouTube-Comment-Collector.git
@@ -105,8 +105,8 @@ CSV có UTF-8 BOM. Excel: Data → From Text/CSV → chọn UTF-8; JSON mở b�
 
 ## Gói bàn giao cuối
 
-`HKDN-NV18-BaoCao.zip` chứa tài liệu, thống kê, schema, log 35 PASS và mẫu metadata tối giản. Hướng dẫn tối đa 4 ảnh nằm trong HKDN_EVIDENCE. Repository mới đã tạo và push branch main; xem HKDN_GIT_STATUS. Gói ZIP là snapshot trước xuất bản GitHub, không tự cập nhật theo các commit mới.
+`HKDN-NV18-BaoCao.zip` chứa tài liệu, thống kê, schema, log 35 PASS và mẫu metadata tối giản. Hướng dẫn tối đa 4 ảnh nằm trong HKDN_EVIDENCE. Repository mới đã tạo và push branch main; xem HKDN_GIT_STATUS. Gói ZIP là snapshot trước xuất bản GitHub, không tự cập nhật theo commit mới.
 
-Dữ liệu outputs/submission cũ chỉ giữ cục bộ, không có trên GitHub. Sau clone, fixture chạy độc lập; reexport, workbook quản lý, script audit và các test đối chiếu dữ liệu thật cần dataset cục bộ tương ứng. Log 35 PASS phản ánh workspace có dataset, không cam kết đủ 35 test chạy trên clone không có dữ liệu.
+Dữ liệu outputs/submission cũ chỉ giữ cục bộ, không có trên GitHub. Sau clone, fixture chạy độc lập; reexport, workbook quản lý, script audit và test đối chiếu dữ liệu thật cần dataset cục bộ tương ứng. Log 35 PASS phản ánh workspace có dataset, không cam kết đủ 35 test chạy trên clone không có dữ liệu.
 
-Kiểm tra bảo mật và điều kiện chuyển Public: [HKDN_SECURITY_REVIEW](docs/HKDN_SECURITY_REVIEW.md). Repository giữ Private trong khi chờ xác nhận xử lý khóa cũ; không gửi khóa qua chat/Git.
+Kiểm tra bảo mật: [HKDN_SECURITY_REVIEW](docs/HKDN_SECURITY_REVIEW.md). Repository đã chuyển **Public** theo quyền người dùng sau khi xác minh không tìm thấy khóa trong lịch sử Git. Khóa cục bộ không bị xóa/thu hồi; không gửi khóa qua chat/Git.

@@ -97,3 +97,9 @@ T?n nhi?m v? d?ng th?ng nh?t NV18. G?i m?i: `HKDN-NV18-BaoCao.zip`; g?i t?n c? g
 ## C?p nh?t xu?t b?n GitHub ? thay th? tr?ng th?i ch?a push ? tr?n
 
 ?? x?c minh t?n c?n tr?ng v? t?o repository Private m?i theo quy?n ng??i d?ng: https://github.com/TranMinhNhut-UTH/HKDN-NV18-YouTube-Comment-Collector. Branch main; commit ??u ti?n 62a9c5c ?? push th?nh c?ng. Ch? xu?t b?n source/t?i li?u ?? r? so?t, kh?ng c? .env, key, venv hay dataset ch?a nh?n d?ng t?c gi?. Xem HKDN_GIT_STATUS.md v? l?ch s? Git cho HEAD cu?i c?ng. G?i ZIP ?? b?n giao tr??c ?? l? snapshot tr??c xu?t b?n, kh?ng t? c?p nh?t theo commit m?i.
+
+## Trạng thái xuất bản mới nhất
+
+Repository đã chuyển **Public** sau khi người dùng cho phép công khai nếu khóa chưa từng lên GitHub. Kiểm tra lại toàn bộ ref/lịch sử và mọi Git object không tìm thấy khóa cục bộ hoặc chuỗi dạng Google API key. Không phát hiện thông tin nhận dạng tác giả trong Git. Không xóa hay thu hồi khóa cục bộ. Trạng thái Public này thay thế các mô tả Private ở những mục lịch sử phía trên.
+
+Repository: https://github.com/TranMinhNhut-UTH/HKDN-NV18-YouTube-Comment-Collector

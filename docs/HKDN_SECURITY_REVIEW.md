@@ -27,3 +27,13 @@ Giá trị cũ trong .env.example đã được thay trước git init; không c
 ## Điều kiện xuất bản
 
 Git hiện không phát hiện bí mật, nhưng vấn đề khóa cũ chưa giải quyết. Chưa chuyển Public, chưa thể xác minh truy cập công khai ẩn danh. Đã xác minh nhãn Private và README render đúng tiêu đề trên trang GitHub đăng nhập. Quét mẫu và rà soát thủ công không bảo đảm tuyệt đối mọi loại bí mật/PII; kết luận chỉ áp dụng file/ref quan sát được. Snapshot trình duyệt .playwright-mcp/ được ignore, không xuất bản.
+
+## Cập nhật cuối theo quyền chuyển Public của người dùng
+
+Trạng thái mới nhất: **PUBLIC**, thay thế yêu cầu giữ Private trong các phần đánh giá trước ở trên. Người dùng cho phép công khai khi khóa chưa từng nằm trong GitHub, không bắt buộc thu hồi ngay nếu khóa chỉ ở cục bộ.
+
+Đã fetch và kiểm kê toàn bộ ref remote: HEAD và main, không có tag/pull ref. Đã quét lại 4 commit, 59 blob, 4 commit object, 12 tree object (75 object tổng cộng), bao gồm mọi object cục bộ và 51 file tracked. Đối chiếu chính xác giá trị khóa hiện có trong .env không có kết quả trong bất kỳ object/file tracked nào. Không phát hiện mẫu credential thật hoặc ID tác giả thật khác. .env chưa có trong bất kỳ commit nào; .env.example trống từ commit đầu tiên; không có dữ liệu outputs/submission/venv/snapshot trong lịch sử.
+
+Repository này được tạo mới và mọi thao tác commit/push đã được quan sát; không có thao tác rewrite lịch sử. Với lịch sử hiện có và chuỗi tạo/push đã quan sát, không có bằng chứng khóa đã được đưa lên GitHub. Giá trị cũ của .env.example không được lưu riêng nên không thể so sánh độc lập với .env; tuy nhiên bộ quét không thấy bất kỳ chuỗi dạng Google API key nào trong toàn bộ Git object.
+
+Đã chuyển repository Public theo điều kiện người dùng vừa cấp. Không thu hồi/xóa hoặc thay đổi khóa cục bộ, không sửa chức năng. Khóa thật vẫn cần được bảo vệ cục bộ; không coi việc làm Public là xác nhận khóa đã bị thu hồi. Các kết luận điều kiện Private trước đây là lịch sử kiểm tra trước khi người dùng điều chỉnh quyền.
